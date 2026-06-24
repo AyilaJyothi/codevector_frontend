@@ -1,6 +1,10 @@
 import axios from "axios";
 
-const API = "http://localhost:5000";
+const API =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.DEV
+    ? "http://localhost:5000"
+    : "https://codevector-backend-xnff.onrender.com");
 
 export const getProducts = async (params) => {
   const cleanParams = Object.fromEntries(
