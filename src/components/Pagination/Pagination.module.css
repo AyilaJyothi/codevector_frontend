@@ -1,0 +1,74 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 28px;
+  padding: 16px 0;
+  flex-wrap: wrap;
+}
+
+.count {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.nav {
+  display: flex;
+  gap: 10px;
+}
+
+.prevBtn,
+.nextBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s;
+}
+
+.prevBtn {
+  background: var(--disabled-bg);
+  color: var(--text-muted);
+}
+
+.prevBtn:not(:disabled) {
+  background: var(--card-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+.prevBtn:not(:disabled):hover {
+  background: var(--hover-bg);
+}
+
+.nextBtn {
+  background: #2563eb;
+  color: white;
+}
+
+.nextBtn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.prevBtn:disabled,
+.nextBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav {
+    justify-content: center;
+  }
+}
